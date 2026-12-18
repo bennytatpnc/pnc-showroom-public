@@ -1,0 +1,9 @@
+# NEVER commit the inventory workbook: it contains loaded cost.
+*.xlsx
+*.xls
+*.xlsm
+~$*
+.vercel
+.DS_Store
+Thumbs.db
+__pycache__/
